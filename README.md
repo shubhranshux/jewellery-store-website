@@ -1,28 +1,35 @@
-# Trident Website (Temp App)
+# Terona High Jewellery | Modern E-Commerce Experience
 
-A modern, responsive, and animated web application built for Trident Academy of Technology using React, Vite, and Tailwind CSS. The project incorporates advanced animations, smooth scrolling, and dynamic routing to deliver a premium user experience.
+A premium, luxury editorial web application built for the House of Terona. This project pushes the boundaries of modern web design with fluid typography, immersive parallax effects, and butter-smooth scrolling animations powered by GSAP.
+
+![Terona Preview](public/assets/brand-story.png)
+
+## 💎 Features
+
+- **High-End Editorial Design:** Typography-driven layouts utilizing `Bodoni Moda` and a sophisticated color palette (Emerald Green, Red Satin, Gold/Beige, and Deep Black).
+- **Advanced GSAP Animations:** Custom animation hooks including `FadeInUp`, `SlideInRight`, `ParallaxLayer`, and staggered reveal effects synced precisely to scroll position.
+- **Fluid Smooth Scrolling:** Integrated `Lenis` for a hardware-accelerated, frictionless scrolling experience.
+- **Hyper-Responsive Layouts:** Meticulously optimized for all screen sizes, from mobile devices to ultra-wide desktop monitors, ensuring no horizontal scrollbar blowouts.
+- **Dynamic Interactions:** Magnetic buttons, cursor-following glows, ambient noise overlays, and interactive hover states.
 
 ## 🚀 Tech Stack
 
-- **Framework:** [React 19](https://react.dev/) + [Vite](https://vitejs.dev/)
+- **Framework:** [React](https://react.dev/) + [Vite](https://vitejs.dev/)
 - **Styling:** [Tailwind CSS](https://tailwindcss.com/)
-- **Routing:** [React Router v7](https://reactrouter.com/)
-- **Animations:** 
-  - [GSAP](https://gsap.com/) (GreenSock Animation Platform)
-  - [Framer Motion](https://www.framer.com/motion/)
+- **Animations:** [GSAP (GreenSock Animation Platform)](https://gsap.com/) + `ScrollTrigger`
 - **Smooth Scrolling:** [Lenis](https://lenis.studiofreight.com/)
 - **Icons:** [Lucide React](https://lucide.dev/)
-- **Typography Animation:** [Split-Type](https://www.npmjs.com/package/split-type)
 
 ## 📁 Project Structure
 
-The project follows a modular architecture:
-
-- `src/components/`: Reusable UI components (e.g., Header, Footer, Hero, Testimonials, Placements).
-- `src/pages/`: Page-level components corresponding to different routes (e.g., About, Alumni, Career, NAAC, NBA, NIRF).
-- `src/utils/`: Utility functions and animation helpers.
-- `src/data/`: Static data and configuration files.
-- `src/assets/`: Images, icons, and other static assets.
+- `src/components/` - The core building blocks of the UI.
+  - `Hero.jsx` - Parallax red satin hero with elegant typography.
+  - `CollectionsSection.jsx` - Split-screen sticky scroll reveal.
+  - `EditorialSection.jsx` - Brand story with right-slide images.
+  - `FAQSection.jsx` & `ContactSection.jsx` - Interactive accordions and hover-state maps.
+  - `Footer.jsx` - Cascading bottom navigation.
+- `src/utils/animations.jsx` - Centralized GSAP custom animation hooks and wrappers.
+- `src/lib/gsap-setup.js` - Global GSAP and ScrollTrigger configuration.
 
 ## 🛠️ Getting Started
 
@@ -32,14 +39,24 @@ Make sure you have [Node.js](https://nodejs.org/) installed on your machine.
 
 ### Installation
 
-1. Install the dependencies:
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/shubhranshux/jewellery-store-website.git
+   ```
+
+2. Navigate to the project directory:
+   ```bash
+   cd jewellery-store-website
+   ```
+
+3. Install the dependencies:
    ```bash
    npm install
    ```
 
-### Development
+### Development Server
 
-To start the development server with Hot Module Replacement (HMR):
+Start the development server with Hot Module Replacement (HMR):
 
 ```bash
 npm run dev
@@ -59,17 +76,6 @@ To preview the production build locally:
 npm run preview
 ```
 
-## 🎨 Features
+## 📝 License
 
-- **Advanced Animations:** Utilizes GSAP and Framer Motion for scroll-triggered animations, page transitions, and interactive elements.
-- **Responsive Design:** Fully responsive layout built with Tailwind CSS, ensuring a seamless experience across all devices.
-- **Comprehensive Pages:** Includes specialized pages for AICTE, NAAC, NBA, and BPUT compliance, along with academic and placement information.
-- **Smooth Scrolling:** Integrated Lenis for a fluid and native-feeling scroll experience.
-
-## 📝 Linting
-
-This project uses ESLint for code quality and consistency:
-
-```bash
-npm run lint
-```
+This project is proprietary and built specifically for the Terona brand. All rights reserved.
